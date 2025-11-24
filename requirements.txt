@@ -1,0 +1,5 @@
+# requirements.txt (install these: pip install django scikit-learn pandas numpy)
+django==5.0.4
+scikit-learn==1.5.0
+pandas==2.2.2
+numpy==1.26.4

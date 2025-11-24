@@ -1,0 +1,501 @@
+Age,Gender,Drug_Type,Addiction_Severity,Daily_Usage,Years_Using,Mental_Health_Score,Recovery_Program,Recovery_Time_Months
+56,Male,Cannabis,10,199.88,9,1.6,Counseling,25
+46,Female,Alcohol,2,9.74,10,8.5,Rehab + Therapy,8
+32,Male,Cannabis,7,195.44,5,6.4,Rehab + Therapy,13
+25,Male,Cocaine,2,81.44,9,2.0,Counseling,14
+38,Male,Heroin,3,174.16,4,1.8,Counseling,17
+56,Male,Alcohol,7,156.5,13,9.2,Medication,20
+36,Male,Meth,4,113.45,10,7.0,Medication,18
+40,Male,Cocaine,1,147.72,2,8.5,Medication,3
+28,Male,Cannabis,5,175.72,3,8.9,Rehab + Therapy,11
+28,Female,Cocaine,9,80.89,13,6.1,Rehab + Therapy,21
+41,Male,Alcohol,8,65.47,11,5.7,Medication,18
+53,Male,Cannabis,9,133.55,1,4.9,Rehab + Therapy,12
+57,Female,Heroin,10,161.59,14,3.9,Rehab + Therapy,20
+41,Female,Cocaine,9,152.48,14,4.9,Counseling,32
+20,Female,Alcohol,7,159.58,6,8.0,Counseling,16
+39,Male,Meth,4,87.17,13,6.4,Rehab + Therapy,14
+19,Female,Cannabis,5,163.59,6,9.0,Medication,9
+41,Male,Cocaine,1,24.13,1,5.0,Rehab,7
+47,Male,Cocaine,1,108.94,11,6.5,Medication,10
+55,Male,Heroin,3,1.25,13,6.7,Rehab,21
+19,Male,Heroin,8,64.98,3,6.3,Medication,16
+38,Female,Meth,2,73.36,5,7.3,Counseling,10
+50,Female,Meth,4,79.29,3,3.1,Rehab + Therapy,8
+29,Male,Alcohol,2,139.12,10,5.6,Rehab + Therapy,12
+39,Male,Alcohol,5,77.77,3,1.9,Counseling,12
+42,Male,Meth,9,89.79,14,4.5,Rehab,26
+44,Female,Meth,1,47.59,10,5.4,Rehab,14
+59,Male,Cannabis,5,74.71,3,6.9,Rehab,11
+45,Male,Heroin,9,45.53,5,9.6,Counseling,28
+33,Female,Alcohol,1,14.73,13,6.4,Rehab,15
+32,Female,Heroin,9,120.73,5,7.7,Counseling,25
+20,Male,Heroin,8,133.68,4,5.6,Medication,15
+54,Female,Meth,4,123.94,1,6.7,Medication,10
+24,Female,Cannabis,10,92.75,5,1.6,Counseling,23
+38,Male,Cocaine,5,76.02,10,3.3,Rehab + Therapy,12
+26,Female,Cannabis,5,172.68,5,4.3,Medication,9
+56,Male,Cannabis,6,103.86,4,5.3,Rehab,13
+35,Female,Heroin,7,95.89,6,1.4,Counseling,23
+21,Male,Cannabis,8,5.23,10,2.3,Rehab,19
+42,Male,Alcohol,8,68.32,4,3.5,Rehab,13
+31,Male,Heroin,2,76.1,14,9.7,Rehab + Therapy,14
+26,Female,Alcohol,9,79.82,7,4.0,Rehab,17
+43,Male,Cocaine,7,116.08,7,5.3,Rehab + Therapy,16
+19,Female,Heroin,4,106.77,2,2.8,Medication,13
+37,Male,Cocaine,4,121.62,3,6.5,Counseling,9
+45,Male,Heroin,8,153.0,1,3.5,Rehab,15
+24,Female,Meth,4,162.62,8,2.9,Counseling,17
+25,Male,Cannabis,6,143.65,9,5.6,Rehab,15
+52,Male,Meth,5,191.11,4,1.0,Counseling,18
+31,Female,Cocaine,3,3.74,6,1.1,Rehab,9
+34,Male,Cannabis,10,39.24,9,3.0,Rehab,19
+53,Male,Heroin,2,1.61,6,1.3,Rehab,10
+57,Male,Cannabis,9,129.53,14,2.0,Rehab,24
+21,Male,Alcohol,10,179.62,12,4.0,Rehab,24
+19,Female,Cannabis,9,48.77,12,8.2,Rehab,21
+23,Female,Alcohol,1,185.41,12,6.1,Rehab,12
+59,Male,Cannabis,10,12.15,9,5.6,Rehab,20
+21,Female,Alcohol,3,186.89,4,3.6,Rehab,8
+46,Male,Cocaine,8,70.39,8,9.4,Counseling,27
+35,Female,Meth,6,20.37,9,4.6,Rehab + Therapy,19
+43,Male,Heroin,5,97.23,4,1.8,Rehab,12
+51,Male,Cannabis,5,51.43,5,6.6,Rehab + Therapy,11
+27,Male,Meth,6,57.05,14,2.0,Rehab,25
+53,Male,Heroin,7,61.53,8,4.1,Rehab,18
+31,Male,Heroin,1,160.62,12,5.6,Counseling,20
+48,Male,Alcohol,9,107.88,10,8.9,Medication,23
+32,Female,Cocaine,3,62.33,14,5.4,Medication,14
+25,Male,Cocaine,4,122.11,6,7.3,Counseling,14
+31,Female,Meth,10,143.26,12,9.9,Rehab + Therapy,24
+40,Male,Cocaine,1,54.6,7,2.2,Medication,9
+57,Female,Cannabis,10,82.77,3,3.5,Counseling,22
+38,Female,Cocaine,3,24.47,7,4.6,Counseling,16
+33,Female,Meth,2,36.31,12,4.8,Medication,16
+35,Male,Cocaine,2,136.26,14,4.7,Rehab + Therapy,10
+41,Male,Cannabis,1,36.37,8,9.2,Counseling,12
+43,Female,Alcohol,8,105.08,10,7.4,Rehab,22
+42,Male,Meth,3,141.84,6,6.5,Rehab + Therapy,11
+58,Female,Alcohol,3,21.46,10,3.8,Rehab + Therapy,10
+46,Male,Alcohol,6,113.51,9,8.4,Medication,12
+32,Female,Alcohol,8,51.39,13,9.6,Medication,21
+18,Female,Heroin,9,192.59,6,8.4,Rehab,23
+42,Male,Heroin,9,96.76,12,1.0,Counseling,31
+24,Female,Alcohol,4,161.22,9,6.7,Medication,15
+26,Male,Meth,5,110.09,13,1.5,Medication,19
+41,Female,Cannabis,2,8.78,4,3.3,Rehab + Therapy,7
+18,Female,Cannabis,9,126.67,8,1.5,Medication,16
+25,Male,Cocaine,8,190.29,11,6.4,Medication,21
+41,Male,Meth,3,120.36,4,7.2,Medication,11
+28,Male,Heroin,9,163.86,2,2.0,Medication,18
+34,Female,Alcohol,3,176.85,10,4.5,Rehab + Therapy,10
+25,Male,Cocaine,9,45.69,11,5.1,Rehab,23
+52,Female,Cannabis,2,42.49,9,4.3,Rehab,12
+52,Female,Heroin,10,122.24,5,2.1,Counseling,26
+50,Male,Heroin,9,82.26,4,4.8,Medication,16
+22,Male,Alcohol,8,167.99,2,7.8,Rehab + Therapy,15
+59,Female,Cannabis,9,180.01,1,1.6,Counseling,20
+56,Female,Meth,5,70.75,11,1.7,Counseling,21
+58,Male,Heroin,2,47.45,7,4.2,Rehab,14
+45,Male,Alcohol,8,156.13,6,9.5,Rehab + Therapy,13
+24,Male,Meth,6,55.03,2,7.0,Rehab + Therapy,12
+26,Male,Cannabis,8,164.54,8,7.1,Rehab + Therapy,15
+25,Male,Heroin,5,84.81,11,4.3,Rehab,19
+29,Female,Meth,10,133.54,4,6.3,Rehab,20
+51,Female,Meth,2,19.2,8,1.1,Rehab,12
+50,Female,Meth,6,124.81,7,6.7,Rehab,16
+40,Female,Heroin,5,90.41,5,9.2,Rehab,14
+41,Male,Heroin,5,117.36,10,6.5,Medication,18
+54,Male,Cocaine,1,33.69,10,8.9,Medication,10
+52,Male,Cannabis,2,147.4,12,7.5,Rehab + Therapy,12
+57,Female,Alcohol,8,172.57,8,2.1,Counseling,25
+39,Female,Meth,3,43.43,14,9.1,Rehab + Therapy,15
+44,Male,Cocaine,10,19.23,9,1.6,Counseling,29
+52,Male,Alcohol,3,4.83,5,5.8,Rehab,10
+18,Female,Cocaine,8,128.43,10,2.3,Counseling,27
+52,Female,Heroin,8,121.46,5,1.1,Rehab + Therapy,16
+54,Male,Meth,2,109.38,2,4.8,Rehab + Therapy,9
+31,Male,Alcohol,8,46.47,5,3.7,Counseling,20
+20,Female,Alcohol,1,78.24,3,5.4,Medication,2
+18,Male,Alcohol,6,118.94,7,6.2,Rehab,16
+22,Male,Alcohol,8,99.4,10,1.4,Rehab,21
+43,Male,Alcohol,3,197.56,5,2.1,Rehab + Therapy,6
+31,Female,Cocaine,8,27.37,8,6.0,Medication,19
+56,Female,Meth,1,139.06,1,4.1,Counseling,10
+44,Female,Heroin,9,80.92,3,7.6,Rehab,19
+26,Female,Heroin,9,85.7,3,6.9,Medication,20
+32,Female,Heroin,5,143.55,9,8.6,Rehab,23
+32,Female,Heroin,10,138.52,5,7.2,Medication,19
+43,Female,Cocaine,4,198.25,12,4.9,Medication,13
+59,Male,Cannabis,6,25.77,9,7.1,Rehab + Therapy,14
+30,Male,Meth,7,20.91,13,3.5,Rehab,25
+49,Male,Alcohol,5,144.9,9,3.8,Counseling,17
+56,Male,Cannabis,10,115.72,1,8.1,Rehab + Therapy,16
+49,Male,Heroin,9,54.9,2,5.0,Rehab + Therapy,13
+21,Male,Cannabis,3,15.98,5,8.2,Counseling,12
+47,Male,Meth,7,17.22,4,8.4,Rehab + Therapy,13
+54,Female,Alcohol,10,178.85,10,8.7,Medication,24
+40,Female,Alcohol,10,38.45,9,9.2,Medication,24
+56,Male,Meth,5,64.74,7,4.9,Rehab,15
+32,Male,Meth,7,45.41,6,3.9,Rehab,18
+46,Female,Heroin,2,71.06,7,6.2,Counseling,17
+53,Male,Alcohol,4,13.98,1,4.3,Rehab,7
+30,Male,Cannabis,2,103.86,1,6.4,Medication,4
+49,Female,Cocaine,7,13.62,8,7.4,Counseling,23
+24,Male,Cocaine,2,160.09,13,7.2,Counseling,15
+39,Female,Meth,1,46.82,13,4.4,Rehab,16
+45,Male,Heroin,9,108.05,2,2.5,Medication,16
+19,Female,Cocaine,1,176.03,12,4.9,Counseling,15
+59,Female,Alcohol,8,130.21,10,2.3,Medication,21
+23,Female,Meth,2,106.64,11,9.0,Medication,12
+45,Male,Cannabis,8,64.93,9,4.1,Medication,19
+45,Female,Meth,3,66.67,7,2.4,Rehab,13
+37,Male,Cannabis,6,133.93,6,1.2,Rehab + Therapy,11
+47,Male,Meth,3,198.83,1,6.8,Rehab + Therapy,10
+28,Male,Meth,7,132.4,1,6.7,Counseling,19
+45,Male,Meth,10,111.6,2,4.1,Medication,20
+42,Female,Cannabis,9,146.16,6,1.6,Rehab,20
+56,Female,Cannabis,2,93.09,14,4.7,Medication,13
+50,Male,Meth,5,12.12,6,3.8,Medication,14
+18,Male,Cocaine,6,112.5,2,7.1,Rehab,10
+44,Female,Heroin,4,191.53,1,6.5,Rehab + Therapy,7
+30,Male,Heroin,4,35.14,10,4.3,Medication,22
+58,Female,Heroin,4,138.03,5,3.0,Medication,16
+20,Male,Cannabis,2,40.27,5,9.9,Rehab + Therapy,4
+56,Male,Cannabis,4,107.21,2,5.1,Rehab,5
+23,Female,Cocaine,1,19.43,6,7.2,Counseling,12
+25,Male,Heroin,6,90.13,9,2.3,Rehab + Therapy,17
+44,Female,Heroin,1,151.26,2,5.4,Counseling,11
+26,Male,Meth,10,69.58,10,1.2,Counseling,31
+54,Male,Cannabis,6,133.02,2,5.5,Rehab + Therapy,9
+50,Male,Heroin,1,159.11,3,9.7,Medication,9
+59,Female,Cocaine,6,185.44,13,4.5,Counseling,25
+41,Male,Cocaine,10,47.0,7,1.4,Counseling,22
+32,Male,Heroin,8,79.92,6,1.3,Rehab,20
+49,Male,Cannabis,2,30.57,12,4.5,Medication,10
+49,Male,Cocaine,2,198.5,8,2.4,Counseling,15
+41,Female,Meth,4,185.41,8,1.2,Rehab,22
+58,Female,Cocaine,3,108.04,6,7.8,Medication,12
+29,Male,Alcohol,4,168.42,12,5.1,Rehab + Therapy,12
+56,Female,Alcohol,7,104.24,11,3.6,Rehab + Therapy,17
+19,Male,Cannabis,1,124.75,10,9.1,Rehab,11
+20,Male,Heroin,6,17.92,3,2.0,Rehab + Therapy,13
+54,Male,Cannabis,3,151.08,3,9.6,Counseling,11
+34,Female,Cannabis,10,25.63,1,3.8,Medication,19
+19,Female,Cannabis,7,165.23,7,9.0,Counseling,17
+19,Female,Cannabis,10,156.43,5,6.4,Counseling,24
+45,Female,Meth,2,141.78,4,8.4,Rehab + Therapy,7
+40,Female,Meth,2,7.33,10,9.9,Counseling,19
+54,Female,Cocaine,4,60.7,4,3.6,Rehab + Therapy,8
+49,Female,Alcohol,1,52.7,14,9.7,Medication,11
+50,Female,Cannabis,3,72.09,4,4.5,Medication,7
+18,Female,Cocaine,9,17.62,6,4.5,Counseling,26
+36,Male,Alcohol,7,187.4,8,4.1,Rehab,18
+19,Female,Heroin,7,110.81,8,5.9,Rehab + Therapy,14
+43,Female,Meth,4,61.17,5,2.4,Rehab + Therapy,12
+49,Female,Alcohol,2,79.46,6,6.0,Counseling,9
+23,Female,Heroin,4,89.5,4,5.9,Rehab + Therapy,8
+49,Female,Alcohol,6,120.16,12,7.9,Rehab + Therapy,15
+21,Female,Meth,3,103.18,14,8.5,Rehab,18
+28,Female,Meth,1,183.89,11,5.0,Rehab,19
+34,Female,Cocaine,8,99.44,13,3.7,Counseling,29
+55,Female,Cannabis,5,198.43,9,3.3,Rehab,12
+41,Female,Alcohol,5,170.3,8,2.8,Counseling,16
+22,Female,Alcohol,4,41.78,10,1.5,Medication,15
+51,Male,Heroin,6,186.13,12,4.1,Counseling,31
+23,Male,Meth,3,23.36,10,3.4,Medication,12
+39,Female,Alcohol,9,163.51,1,9.7,Counseling,14
+28,Female,Meth,5,76.19,2,6.0,Rehab + Therapy,15
+33,Male,Alcohol,3,175.61,9,4.1,Rehab,13
+50,Female,Cocaine,1,173.62,8,6.2,Medication,8
+26,Male,Cannabis,10,161.2,14,2.3,Counseling,32
+23,Male,Alcohol,6,158.03,3,5.0,Rehab,6
+33,Male,Meth,2,61.01,8,6.6,Counseling,16
+46,Male,Cocaine,3,16.28,12,5.4,Rehab,16
+20,Male,Alcohol,1,80.66,1,4.6,Rehab,5
+37,Female,Heroin,9,34.79,10,9.9,Counseling,28
+53,Male,Cannabis,8,139.02,4,8.9,Medication,14
+36,Female,Alcohol,2,69.29,3,6.6,Medication,4
+43,Female,Cocaine,8,195.12,6,6.1,Rehab + Therapy,16
+20,Male,Heroin,9,128.23,7,6.6,Rehab,20
+36,Male,Cocaine,1,164.51,4,2.8,Rehab + Therapy,5
+37,Female,Cocaine,5,26.59,7,4.6,Rehab + Therapy,10
+49,Male,Heroin,8,172.42,9,1.4,Counseling,29
+24,Male,Cocaine,2,184.56,11,5.3,Counseling,19
+58,Female,Heroin,4,97.46,2,5.9,Counseling,14
+50,Female,Alcohol,7,121.29,11,3.0,Rehab,19
+57,Male,Heroin,3,152.99,3,9.7,Counseling,11
+56,Female,Heroin,5,35.05,5,9.2,Counseling,18
+35,Male,Cannabis,8,100.56,3,7.5,Rehab,14
+57,Male,Heroin,10,79.79,11,5.8,Rehab,32
+18,Male,Heroin,3,29.36,8,8.8,Medication,12
+28,Female,Alcohol,4,73.57,12,2.2,Counseling,22
+45,Female,Cannabis,9,13.73,10,8.1,Counseling,27
+42,Female,Meth,7,5.26,8,2.1,Counseling,25
+40,Female,Alcohol,1,27.12,8,8.1,Medication,11
+48,Female,Alcohol,4,192.63,12,3.5,Counseling,20
+47,Male,Meth,4,109.95,12,8.9,Medication,19
+59,Male,Heroin,9,193.17,9,9.5,Rehab + Therapy,19
+52,Male,Cocaine,6,86.56,4,2.3,Medication,16
+24,Male,Cannabis,9,62.43,5,5.2,Rehab + Therapy,16
+33,Female,Cocaine,6,101.28,5,9.8,Counseling,17
+43,Male,Meth,6,87.96,8,5.4,Rehab + Therapy,13
+19,Female,Alcohol,5,21.22,7,8.8,Medication,12
+18,Male,Alcohol,5,128.2,9,6.3,Rehab,13
+29,Female,Cannabis,2,43.29,14,4.4,Rehab + Therapy,12
+22,Female,Alcohol,8,123.96,8,3.6,Rehab + Therapy,17
+54,Male,Alcohol,8,130.08,2,2.8,Counseling,16
+49,Male,Cannabis,1,30.49,10,7.9,Medication,9
+26,Male,Cannabis,8,12.36,12,4.5,Rehab + Therapy,17
+58,Male,Meth,5,156.17,4,5.6,Rehab + Therapy,14
+52,Female,Alcohol,2,92.01,6,5.4,Rehab + Therapy,2
+36,Male,Alcohol,2,11.73,12,6.2,Rehab + Therapy,9
+33,Male,Meth,6,198.97,2,8.8,Rehab,15
+20,Female,Heroin,9,11.65,7,9.8,Medication,23
+37,Male,Heroin,1,139.04,3,4.7,Counseling,9
+41,Male,Heroin,6,196.74,13,8.4,Counseling,24
+50,Male,Meth,9,47.91,3,7.9,Rehab,20
+41,Male,Alcohol,8,28.54,11,6.2,Medication,18
+28,Male,Meth,6,24.36,2,9.6,Rehab + Therapy,10
+25,Female,Meth,3,60.72,11,2.8,Rehab,16
+53,Male,Heroin,8,20.3,8,2.0,Medication,20
+55,Male,Cocaine,9,138.46,6,8.7,Rehab + Therapy,15
+57,Male,Alcohol,1,12.55,1,5.0,Rehab,1
+37,Male,Heroin,9,101.93,12,8.6,Medication,26
+52,Male,Cocaine,6,199.34,1,9.0,Counseling,17
+42,Female,Cocaine,6,162.81,7,1.6,Counseling,21
+52,Male,Cannabis,4,123.08,8,9.0,Medication,9
+42,Female,Alcohol,1,61.32,5,5.0,Counseling,7
+46,Female,Cocaine,10,124.82,12,5.6,Medication,24
+35,Male,Heroin,8,105.46,11,6.6,Rehab + Therapy,21
+35,Male,Cannabis,2,85.27,5,9.3,Medication,8
+19,Male,Alcohol,1,26.23,4,1.2,Rehab + Therapy,3
+52,Male,Meth,2,177.33,14,5.3,Rehab,18
+33,Female,Heroin,1,90.01,6,7.2,Medication,11
+58,Male,Cocaine,1,39.01,14,7.5,Rehab,17
+53,Male,Cocaine,9,73.62,6,7.2,Counseling,25
+50,Male,Heroin,1,82.88,3,2.2,Rehab + Therapy,9
+21,Male,Cocaine,4,165.52,9,3.7,Medication,14
+50,Male,Cannabis,10,146.75,12,4.2,Rehab,26
+31,Male,Alcohol,6,153.88,11,8.2,Rehab + Therapy,15
+38,Female,Cannabis,7,2.31,14,3.5,Rehab + Therapy,16
+37,Female,Cocaine,2,83.29,7,2.9,Counseling,16
+25,Male,Meth,6,96.32,1,9.6,Counseling,18
+24,Male,Alcohol,7,3.94,13,1.1,Rehab + Therapy,16
+20,Male,Alcohol,10,52.04,7,10.0,Rehab + Therapy,15
+34,Female,Heroin,10,152.08,5,7.1,Medication,21
+50,Male,Heroin,2,27.51,5,8.5,Rehab + Therapy,10
+29,Female,Meth,2,107.11,14,3.7,Medication,17
+39,Male,Alcohol,10,43.12,13,1.1,Rehab + Therapy,21
+39,Male,Meth,7,2.52,2,7.6,Counseling,23
+47,Male,Heroin,1,48.32,4,8.5,Medication,11
+55,Male,Heroin,8,195.18,12,7.7,Rehab,25
+55,Female,Alcohol,3,160.33,6,2.3,Counseling,14
+25,Female,Cannabis,6,191.92,10,7.8,Medication,14
+44,Male,Cocaine,9,97.62,11,7.9,Medication,23
+44,Male,Heroin,6,22.04,7,6.9,Rehab,22
+51,Female,Heroin,9,109.64,11,7.9,Medication,23
+38,Female,Cannabis,7,90.93,5,8.6,Rehab + Therapy,10
+47,Female,Cannabis,9,168.89,9,6.5,Rehab,19
+50,Female,Meth,2,19.71,3,1.8,Counseling,10
+45,Male,Meth,8,97.7,1,5.4,Counseling,19
+50,Female,Cocaine,8,30.09,4,1.7,Rehab + Therapy,13
+22,Male,Cocaine,2,65.0,9,4.7,Counseling,12
+36,Female,Alcohol,4,147.5,4,4.7,Medication,9
+21,Female,Meth,7,95.26,2,1.6,Medication,17
+52,Female,Heroin,4,75.24,10,4.1,Rehab + Therapy,13
+34,Female,Meth,4,78.96,14,2.0,Counseling,28
+45,Female,Heroin,6,91.94,14,8.3,Counseling,29
+47,Male,Cannabis,10,157.02,5,9.5,Rehab + Therapy,17
+46,Male,Meth,6,178.43,3,1.7,Rehab,14
+23,Female,Cannabis,10,191.07,13,9.6,Counseling,31
+52,Female,Cocaine,3,157.4,12,5.7,Rehab,14
+58,Male,Cocaine,9,63.15,13,3.7,Counseling,32
+54,Female,Alcohol,10,137.66,9,1.7,Counseling,26
+41,Female,Meth,2,87.58,4,5.5,Counseling,14
+46,Male,Cannabis,6,51.01,6,8.2,Counseling,15
+48,Female,Heroin,7,168.19,2,7.4,Medication,13
+52,Female,Cocaine,9,7.78,6,1.5,Rehab,21
+50,Male,Cocaine,3,180.36,3,1.7,Rehab,7
+38,Male,Heroin,10,92.35,12,4.6,Counseling,34
+49,Male,Cannabis,3,127.48,12,3.7,Counseling,14
+40,Female,Cannabis,7,131.9,9,3.1,Rehab,19
+50,Male,Meth,4,179.03,11,3.5,Medication,15
+20,Male,Meth,8,127.37,2,8.2,Rehab + Therapy,15
+35,Male,Alcohol,7,122.83,12,9.4,Rehab + Therapy,17
+42,Male,Cocaine,5,13.42,12,4.6,Rehab,17
+59,Male,Meth,7,103.73,9,9.2,Counseling,27
+48,Male,Cannabis,3,30.12,5,3.9,Counseling,12
+20,Female,Heroin,2,147.51,8,5.3,Medication,12
+57,Female,Cannabis,6,102.49,2,3.0,Rehab + Therapy,7
+41,Male,Cocaine,2,136.08,6,6.8,Medication,6
+49,Male,Cannabis,3,8.43,3,9.8,Rehab + Therapy,7
+39,Male,Alcohol,6,17.05,12,6.4,Rehab,15
+40,Female,Cocaine,5,143.29,12,4.2,Rehab + Therapy,16
+19,Female,Heroin,8,14.51,14,6.8,Medication,24
+44,Female,Alcohol,9,14.34,10,2.1,Medication,21
+59,Female,Cocaine,3,2.52,5,9.0,Medication,10
+19,Female,Heroin,10,191.3,12,5.5,Rehab,26
+43,Female,Alcohol,3,147.53,8,5.0,Rehab + Therapy,11
+34,Female,Alcohol,3,70.71,10,6.3,Rehab + Therapy,11
+57,Female,Cocaine,6,59.38,14,6.6,Medication,21
+50,Female,Meth,1,70.01,1,1.6,Rehab + Therapy,7
+26,Male,Alcohol,7,154.95,5,7.1,Counseling,15
+56,Male,Alcohol,1,132.31,3,3.2,Counseling,8
+46,Male,Heroin,5,37.12,4,7.4,Counseling,19
+59,Male,Cannabis,10,34.9,2,8.4,Rehab + Therapy,11
+43,Female,Cocaine,8,19.77,9,8.2,Rehab,20
+52,Female,Cocaine,4,132.09,3,6.0,Rehab,11
+42,Male,Meth,5,152.9,2,5.7,Rehab,13
+41,Female,Meth,4,53.08,10,2.3,Rehab,18
+30,Male,Cocaine,4,4.29,11,8.0,Counseling,23
+24,Female,Meth,8,16.53,9,3.4,Counseling,29
+53,Male,Heroin,2,193.58,7,5.5,Medication,9
+37,Female,Cocaine,1,59.16,6,3.6,Rehab + Therapy,8
+18,Female,Meth,3,153.87,1,2.2,Rehab + Therapy,11
+25,Male,Cocaine,9,124.97,5,6.7,Rehab,20
+33,Female,Cannabis,4,76.45,12,1.5,Counseling,21
+31,Male,Alcohol,10,41.22,11,7.7,Rehab,27
+29,Male,Cocaine,5,24.37,14,3.9,Medication,21
+40,Male,Alcohol,2,123.04,11,1.0,Rehab + Therapy,10
+32,Male,Meth,4,154.95,3,5.6,Rehab + Therapy,12
+45,Female,Alcohol,2,128.82,1,1.4,Rehab,5
+51,Female,Cocaine,2,106.11,4,3.5,Medication,8
+19,Female,Cannabis,4,8.49,13,7.4,Rehab + Therapy,13
+49,Male,Meth,6,193.7,2,1.6,Medication,17
+40,Female,Cocaine,7,159.76,2,8.6,Medication,12
+39,Male,Meth,10,58.64,3,1.0,Rehab,24
+42,Female,Heroin,3,196.0,8,3.2,Counseling,19
+39,Female,Alcohol,3,120.42,8,7.7,Rehab,8
+39,Female,Heroin,10,116.53,12,3.8,Counseling,34
+59,Male,Cocaine,6,149.64,7,1.9,Medication,11
+23,Female,Cannabis,3,162.37,6,4.2,Counseling,13
+32,Female,Meth,2,131.33,9,3.4,Medication,15
+54,Male,Alcohol,8,25.71,4,8.6,Rehab + Therapy,11
+50,Female,Meth,5,67.72,12,3.8,Rehab + Therapy,17
+25,Male,Cocaine,1,185.62,1,8.1,Rehab + Therapy,8
+22,Female,Meth,3,45.0,8,9.0,Rehab,14
+56,Male,Alcohol,10,74.5,7,4.9,Rehab,18
+21,Male,Cocaine,8,86.47,7,9.2,Medication,21
+23,Female,Meth,4,87.94,3,4.4,Rehab + Therapy,14
+49,Male,Cannabis,7,122.63,4,9.7,Rehab,14
+47,Male,Cocaine,10,188.62,10,1.8,Rehab + Therapy,22
+52,Male,Cocaine,2,48.21,9,7.2,Rehab,15
+57,Male,Cannabis,7,24.39,6,5.4,Counseling,17
+33,Male,Heroin,5,39.57,5,4.5,Counseling,18
+30,Male,Alcohol,5,177.4,3,6.7,Rehab + Therapy,11
+59,Female,Heroin,6,129.2,9,7.3,Medication,22
+47,Male,Meth,9,57.25,5,1.0,Rehab,22
+36,Male,Cannabis,6,163.21,5,2.5,Rehab,11
+34,Female,Heroin,8,172.29,14,7.4,Counseling,36
+36,Female,Cocaine,7,169.32,4,7.0,Counseling,18
+45,Female,Meth,9,183.79,14,9.7,Medication,25
+43,Female,Meth,4,50.52,4,7.8,Medication,13
+54,Female,Heroin,2,151.03,12,9.6,Medication,18
+43,Female,Heroin,7,92.16,1,7.3,Rehab + Therapy,14
+40,Female,Cannabis,6,168.42,7,3.7,Counseling,19
+26,Male,Alcohol,1,145.73,9,1.9,Rehab + Therapy,8
+29,Male,Heroin,9,155.31,3,8.0,Counseling,24
+18,Female,Heroin,9,131.27,12,6.8,Counseling,33
+18,Male,Cocaine,2,35.57,13,1.4,Rehab,10
+51,Male,Meth,3,109.05,2,4.2,Counseling,12
+49,Male,Alcohol,5,196.94,3,9.6,Counseling,13
+42,Female,Cocaine,5,187.48,1,5.5,Rehab + Therapy,6
+57,Female,Cannabis,1,8.73,6,4.9,Counseling,9
+18,Male,Cannabis,8,33.05,11,5.1,Rehab + Therapy,16
+33,Female,Heroin,8,26.43,11,2.9,Medication,26
+56,Male,Heroin,4,145.22,7,4.3,Counseling,22
+22,Male,Cannabis,7,163.58,11,4.3,Counseling,22
+39,Male,Heroin,10,42.78,11,1.5,Rehab + Therapy,22
+46,Male,Alcohol,3,101.22,2,7.9,Medication,6
+20,Female,Heroin,6,168.16,8,4.7,Rehab,18
+29,Female,Meth,10,146.59,14,8.4,Medication,27
+43,Female,Heroin,10,108.49,6,8.7,Rehab + Therapy,17
+33,Male,Cocaine,9,118.11,14,2.9,Medication,22
+54,Female,Alcohol,1,101.72,4,6.9,Rehab + Therapy,6
+39,Male,Cocaine,5,59.58,5,5.3,Rehab + Therapy,12
+46,Female,Cocaine,4,113.05,8,8.9,Rehab,13
+31,Male,Meth,8,137.81,14,2.9,Counseling,33
+45,Male,Alcohol,1,174.68,3,7.1,Rehab + Therapy,3
+22,Male,Alcohol,9,127.29,3,6.5,Rehab + Therapy,13
+47,Female,Alcohol,6,152.25,14,3.7,Rehab,21
+22,Female,Alcohol,4,32.1,14,2.2,Rehab + Therapy,14
+29,Female,Alcohol,9,92.37,11,6.9,Counseling,27
+33,Female,Meth,5,1.97,4,7.6,Rehab,13
+43,Male,Heroin,5,49.41,1,3.8,Counseling,15
+43,Female,Cocaine,5,145.32,9,6.8,Counseling,20
+38,Female,Alcohol,1,198.36,8,4.6,Rehab,7
+56,Male,Heroin,1,19.93,8,7.4,Rehab + Therapy,10
+53,Male,Heroin,8,80.36,14,2.8,Counseling,29
+50,Male,Cocaine,8,160.03,10,9.0,Counseling,25
+47,Female,Meth,6,40.89,6,3.6,Counseling,21
+54,Male,Cannabis,4,111.06,7,4.3,Counseling,14
+40,Male,Cannabis,2,146.64,6,1.5,Rehab,8
+27,Male,Heroin,2,123.24,9,2.0,Rehab,14
+22,Female,Cocaine,9,37.69,3,5.6,Medication,17
+53,Male,Cannabis,5,71.14,14,3.4,Medication,19
+51,Female,Heroin,4,156.78,3,8.5,Counseling,14
+48,Female,Meth,10,110.89,3,1.1,Rehab + Therapy,15
+27,Male,Cannabis,1,1.15,10,4.4,Counseling,10
+36,Male,Heroin,7,152.22,3,4.0,Rehab + Therapy,13
+49,Female,Heroin,3,7.16,9,1.2,Counseling,18
+18,Male,Alcohol,6,149.17,12,2.1,Medication,15
+22,Male,Meth,5,40.58,4,4.7,Medication,11
+21,Female,Alcohol,5,191.62,13,5.4,Rehab + Therapy,14
+33,Female,Cocaine,5,73.65,7,4.6,Counseling,19
+41,Male,Alcohol,1,65.45,14,5.8,Rehab + Therapy,12
+33,Female,Alcohol,1,29.86,9,6.4,Medication,7
+19,Male,Cannabis,3,61.19,11,1.1,Counseling,16
+45,Male,Heroin,10,175.34,12,5.2,Counseling,31
+49,Male,Meth,4,199.27,7,9.7,Rehab + Therapy,13
+44,Female,Alcohol,5,73.73,9,5.7,Rehab,13
+37,Male,Meth,2,89.78,12,7.1,Rehab + Therapy,15
+41,Male,Alcohol,8,144.44,3,3.8,Medication,10
+29,Male,Cocaine,2,177.25,4,8.0,Medication,7
+52,Female,Alcohol,9,118.65,14,8.0,Medication,23
+50,Female,Cannabis,2,78.37,8,5.7,Medication,10
+50,Female,Heroin,9,82.58,6,9.8,Medication,26
+54,Female,Cocaine,7,139.15,5,2.1,Rehab,17
+29,Female,Alcohol,8,0.74,13,1.2,Counseling,24
+20,Male,Meth,2,123.96,4,7.9,Rehab + Therapy,8
+18,Female,Cocaine,7,71.16,8,8.3,Rehab + Therapy,12
+50,Female,Cocaine,6,158.86,1,2.1,Medication,11
+57,Female,Alcohol,4,18.69,14,3.4,Rehab + Therapy,12
+27,Male,Cocaine,7,117.68,9,1.2,Medication,20
+46,Female,Meth,4,96.25,1,3.6,Rehab,10
+30,Female,Cocaine,2,128.5,8,8.0,Rehab,11
+29,Male,Meth,10,13.06,4,5.7,Counseling,25
+48,Female,Alcohol,7,116.04,9,4.1,Rehab,21
+19,Male,Heroin,8,112.34,14,4.3,Rehab,25
+52,Male,Cocaine,2,112.18,11,1.0,Counseling,21
+40,Male,Heroin,5,120.74,5,3.7,Rehab + Therapy,14
+34,Male,Meth,1,135.33,3,6.8,Medication,9
+43,Male,Cocaine,7,161.02,9,9.8,Medication,19
+25,Female,Cannabis,8,54.04,11,8.6,Rehab + Therapy,17
+46,Male,Heroin,6,165.03,14,1.2,Counseling,24
+43,Male,Cocaine,5,99.7,14,9.1,Rehab + Therapy,16
+27,Female,Heroin,6,15.5,9,8.0,Rehab,21
+43,Male,Cocaine,2,11.8,4,8.0,Counseling,11
+51,Female,Alcohol,1,66.91,11,5.1,Counseling,10
+58,Female,Heroin,7,157.0,4,4.6,Counseling,21
+24,Female,Cannabis,7,141.57,12,3.7,Medication,22
+21,Male,Cannabis,10,157.74,8,1.6,Rehab + Therapy,20
+28,Male,Meth,10,103.5,2,3.1,Counseling,24
+46,Male,Cocaine,2,88.1,9,3.2,Counseling,17
+53,Female,Heroin,2,29.58,13,5.4,Counseling,20
+42,Male,Meth,1,65.71,14,7.7,Rehab + Therapy,10
+38,Male,Heroin,10,86.86,6,5.3,Medication,20
+53,Male,Cocaine,8,17.81,9,1.5,Rehab,24
+27,Female,Cannabis,8,44.2,8,9.6,Medication,16
+54,Female,Alcohol,1,119.69,7,9.5,Counseling,9
+26,Male,Cannabis,8,147.16,13,8.1,Medication,20
+41,Male,Meth,9,199.67,14,9.9,Medication,29
+52,Male,Alcohol,4,186.63,1,5.9,Rehab,11
+52,Male,Meth,1,128.55,14,9.7,Rehab + Therapy,18
+53,Female,Cocaine,1,84.31,12,1.7,Rehab + Therapy,11
+35,Female,Alcohol,3,127.27,3,4.3,Medication,8
+56,Female,Meth,5,157.15,11,3.0,Medication,15
+49,Female,Cocaine,5,23.76,14,2.8,Rehab + Therapy,19
+41,Male,Cannabis,9,82.04,2,2.3,Rehab + Therapy,10
+40,Male,Cocaine,10,167.98,5,6.6,Rehab,21
+49,Male,Heroin,2,76.83,5,8.0,Counseling,12
